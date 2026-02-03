@@ -33,37 +33,37 @@ export const Navigation = (props) => {
 					<ul className="nav navbar-nav navbar-right">
 						<li>
 							<a href="#features" className="page-scroll">
-								Features
+								Caracteristicas
 							</a>
 						</li>
 						<li>
 							<a href="#about" className="page-scroll">
-								About
+								Nosotros
 							</a>
 						</li>
 						<li>
 							<a href="#services" className="page-scroll">
-								Services
+								Servicios
 							</a>
 						</li>
-						<li>
+						{/*<li>
 							<a href="#portfolio" className="page-scroll">
 								Gallery
 							</a>
-						</li>
-						<li>
+						</li>*/}
+						{/*<li>
 							<a href="#testimonials" className="page-scroll">
 								Testimonials
 							</a>
-						</li>
+						</li>*/}
 						<li>
 							<a href="#team" className="page-scroll">
-								Team
+								Equipo
 							</a>
 						</li>
 						<li>
 							<a href="#contact" className="page-scroll">
-								Contact
+								Contacto
 							</a>
 						</li>
 					</ul>

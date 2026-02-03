@@ -1,21 +1,21 @@
 {
 	"Header": {
-		"title": "We are BlackHorse",
-		"paragraph": "Automatiza, Vive, Crece."
+		"title": "We are Black Horse",
+		"paragraph": "Automatiza, Crece, Vive."
 	},
 	"About": {
-		"paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+		"paragraph": "En Black Horse Software Solutions transformamos tu negocio de e-commerce con soluciones tecnológicas robustas y adaptables, basadas en años de experiencia en procesos de negocio. Nuestro alto grado de especialización no solo garantiza la eficiencia y optimización de tus operaciones, sino que también te ofrece la tranquilidad de saber que tu negocio está en manos expertas, permitiéndote disfrutar, tanto de su éxito comercial, como de tu vida personal.",
 		"Why": [
-			"Lorem ipsum dolor",
-			"Tempor incididunt",
-			"Lorem ipsum dolor",
-			"Incididunt ut labore"
+			"Pensamos en negocio",
+			"Tecnología que escala sin fricción",
+			"Menos problemas, más control",
+			"Operaciones que no se detienen"
 		],
 		"Why2": [
-			"Aliquip ex ea commodo",
-			"Lorem ipsum dolor",
-			"Exercitation ullamco",
-			"Lorem ipsum dolor"
+			"Decisiones claras",
+			"Ventaja competitiva real",
+			"Tu e-commerce funciona solo",
+			"Tranquilidad para crecer"
 		]
 	},
 	"Gallery": [
@@ -68,33 +68,33 @@
 	"Services": [
 		{
 			"icon": "fa fa-wordpress",
-			"name": "Lorem ipsum dolor",
-			"text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+			"name": "Desarrollo de plataformas e-commerce",
+			"text": "Creamos tiendas en línea robustas, escalables y listas para crecer con tu negocio."
 		},
 		{
 			"icon": "fa fa-cart-arrow-down",
-			"name": "Consectetur adipiscing",
-			"text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+			"name": "Integración de sistemas y automatización",
+			"text": "Conectamos tu e-commerce con ERP, CRM, pagos y logística para eliminar procesos manuales."
 		},
 		{
 			"icon": "fa fa-cloud-download",
-			"name": "Lorem ipsum dolor",
-			"text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+			"name": "Soporte y mantenimiento continuo",
+			"text": "Aseguramos la estabilidad, seguridad y rendimiento de tu plataforma día a día."
 		},
 		{
 			"icon": "fa fa-language",
-			"name": "Consectetur adipiscing",
-			"text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+			"name": "Consultoría tecnológica estratégica",
+			"text": "Definimos la arquitectura y las herramientas adecuadas según tus objetivos comerciales."
 		},
 		{
 			"icon": "fa fa-plane",
-			"name": "Lorem ipsum dolor",
-			"text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+			"name": "Escalabilidad y performance",
+			"text": "Preparamos tu infraestructura para picos de tráfico, crecimiento y nuevas funcionalidades."
 		},
 		{
 			"icon": "fa fa-pie-chart",
-			"name": "Consectetur adipiscing",
-			"text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+			"name": "Optimización de procesos de negocio",
+			"text": "Analizamos y mejoramos tu operación digital para reducir costos y errores."
 		}
 	],
 	"Testimonials": [
@@ -131,54 +131,47 @@
 	],
 	"Team": [
 		{
-			"img": "img/team/01.jpg",
+			"img": "img/logos/blackhorse_icon.png",
 			"name": "Nestor",
 			"job": "Chief Executive Officer"
 		},
 		{
-			"img": "img/team/02.jpg",
+			"img": "img/logos/blackhorse_icon.png",
 			"name": "Ivan",
 			"job": "Chief Growth Officer"
 		},
 		{
-			"img": "img/team/03.jpg",
-			"name": "Juan Ma",
-			"job": "Chief Technology Officer"
-		},
-		{
-			"img": "img/team/04.jpg",
+			"img": "img/logos/blackhorse_icon.png",
 			"name": "Antonio",
 			"job": "Chief Data Officer"
 		}
 	],
 	"Contact": {
-		"address": "4321 California St, San Francisco, CA 12345 ",
-		"phone": "+1 123 456 1234",
-		"email": "info@company.com",
-		"facebook": "fb.com",
-		"twitter": "twitter.com",
-		"youtube": "youtube.com"
+		"address": "Santa Fe - Ciudad de México",
+		"phone": "+52 553654 6515",
+		"email": "contacto@blackhorse.solutions",
+		"linkedin": "https://www.linkedin.com/company/black-horse-ss/"
 	},
 	"Features": [
 		{
 			"icon": "fa fa-comments-o",
-			"title": "Lorem ipsum",
-			"text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+			"title": "Innovación con Propósito:",
+			"text": "Impulsa tu e-commerce con soluciones innovadoras que optimizan procesos y te regalan tiempo para lo que realmente importa."
 		},
 		{
 			"icon": "fa fa-bullhorn",
-			"title": "Lorem ipsum",
-			"text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+			"title": "Eficiencia y Bienestar",
+			"text": "Descubre la tecnología que potencia tu negocio y te permite vivir en equilibrio. Automatiza, crece y disfruta cada día."
 		},
 		{
 			"icon": "fa fa-group",
-			"title": "Lorem ipsum",
-			"text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+			"title": "Crecimiento sin Sacrificio",
+			"text": "Con BLACK HORSE SOFTWARE SOLUTIONS, cada proceso se convierte en una oportunidad para alcanzar el éxito profesional y personal."
 		},
 		{
 			"icon": "fa fa-magic",
-			"title": "Lorem ipsum",
-			"text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+			"title": "Transformación que Libera",
+			"text": "Transformamos tu negocio, equilibramos tu vida. Tecnología robusta para que puedas disfrutar cada momento."
 		}
 	]
 }

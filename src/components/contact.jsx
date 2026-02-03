@@ -1,5 +1,10 @@
-import { useState } from "react";
-import emailjs from "emailjs-com";
+import { useEffect, useRef, useState } from "react";
+import { createClient } from "@supabase/supabase-js";
+
+const supabaseUrl = process.env.REACT_APP_SUPABASE_URL;
+const supabaseAnonKey = process.env.REACT_APP_SUPABASE_ANON_KEY;
+const turnstileSiteKey = process.env.REACT_APP_TURNSTILE_SITE_KEY;
+const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
 const initialState = {
 	name: "",
@@ -10,6 +15,45 @@ const initialState = {
 const currentYear = new Date().getFullYear();
 export const Contact = (props) => {
 	const [{ name, email, message }, setState] = useState(initialState);
+	const [captchaToken, setCaptchaToken] = useState("");
+	const turnstileRef = useRef(null);
+	const turnstileWidgetId = useRef(null);
+
+	useEffect(() => {
+		if (!turnstileSiteKey || !turnstileRef.current) {
+			return;
+		}
+
+		const renderTurnstile = () => {
+			if (!window.turnstile || turnstileWidgetId.current) {
+				return;
+			}
+
+			turnstileWidgetId.current = window.turnstile.render(
+				turnstileRef.current,
+				{
+					sitekey: turnstileSiteKey,
+					callback: (token) => setCaptchaToken(token),
+					"expired-callback": () => setCaptchaToken(""),
+					"error-callback": () => setCaptchaToken(""),
+				}
+			);
+		};
+
+		if (document.querySelector('script[data-turnstile-script="true"]')) {
+			renderTurnstile();
+			return;
+		}
+
+		const script = document.createElement("script");
+		script.src =
+			"https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+		script.async = true;
+		script.defer = true;
+		script.dataset.turnstileScript = "true";
+		script.onload = renderTurnstile;
+		document.body.appendChild(script);
+	}, []);
 
 	const handleChange = (e) => {
 		const { name, value } = e.target;
@@ -17,30 +61,39 @@ export const Contact = (props) => {
 	};
 	const clearState = () => setState({ ...initialState });
 
-	const handleSubmit = (e) => {
+	const handleSubmit = async (e) => {
 		e.preventDefault();
-		console.log(name, email, message);
-
-		{
-			/* replace below with your own Service ID, Template ID and Public Key from your EmailJS account */
+		// Guard: only submit when all required fields are filled.
+		if (!name || !email || !message) {
+			return;
+		}
+		// Guard: require captcha token before submit.
+		if (!captchaToken) {
+			return;
+		}
+		if (!supabaseUrl || !supabaseAnonKey) {
+			console.error("Missing Supabase env vars.");
+			return;
 		}
 
-		emailjs
-			.sendForm(
-				"YOUR_SERVICE_ID",
-				"YOUR_TEMPLATE_ID",
-				e.target,
-				"YOUR_PUBLIC_KEY"
-			)
-			.then(
-				(result) => {
-					console.log(result.text);
-					clearState();
-				},
-				(error) => {
-					console.log(error.text);
-				}
-			);
+		const { error } = await supabase.from("contact_messages").insert([
+			{
+				name,
+				email,
+				message,
+			},
+		]);
+
+		if (error) {
+			console.error(error.message);
+			return;
+		}
+
+		clearState();
+		setCaptchaToken("");
+		if (window.turnstile && turnstileWidgetId.current !== null) {
+			window.turnstile.reset(turnstileWidgetId.current);
+		}
 	};
 	return (
 		<div>
@@ -104,6 +157,12 @@ export const Contact = (props) => {
 									></textarea>
 									<p className="help-block text-danger"></p>
 								</div>
+								{turnstileSiteKey ? (
+									<div
+										ref={turnstileRef}
+										className="cf-turnstile"
+									/>
+								) : null}
 								<div id="success"></div>
 								<button
 									type="submit"
@@ -129,7 +188,7 @@ export const Contact = (props) => {
 							<p>
 								<span>
 									<i className="fa fa-phone"></i> Telefono
-								</span>{" "}
+								</span>
 								{props.data ? props.data.phone : "loading"}
 							</p>
 						</div>
@@ -144,6 +203,8 @@ export const Contact = (props) => {
 					</div>
 					<div className="col-md-12">
 						<div className="row">
+							{/* Social links disabled for now */}
+							{/*
 							<div className="social">
 								<ul>
 									<li>
@@ -181,13 +242,29 @@ export const Contact = (props) => {
 									</li>
 								</ul>
 							</div>
+							*/}
+							<div className="social">
+								<ul>
+									<li>
+										<a
+											href={
+												props.data
+													? props.data.linkedin
+													: "/"
+											}
+										>
+											<i className="fa fa-linkedin"></i>
+										</a>
+									</li>
+								</ul>
+							</div>
 						</div>
 					</div>
 				</div>
 			</div>
 			<div id="footer">
 				<div className="container text-center">
-					<p>&copy; {currentYear} Blackhorse Software Solutions.</p>
+					<p>&copy; {currentYear} Black Horse Software Solutions.</p>
 				</div>
 			</div>
 		</div>

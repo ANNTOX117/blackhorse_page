@@ -7,8 +7,7 @@ export const Team = (props) => {
 				<div className="col-md-8 col-md-offset-2 section-title">
 					<h2>Conoce al Team</h2>
 					<p>
-						Lorem ipsum dolor sit amet, consectetur adipiscing elit
-						duis sed dapibus leonec.
+						Conoce a nuestro equipo de expertos en desarrollo de software y e-commerce.
 					</p>
 				</div>
 				<div id="row">
@@ -16,7 +15,11 @@ export const Team = (props) => {
 						? props.data.map((d, i) => (
 								<div
 									key={`${d.name}-${i}`}
-									className="col-md-3 col-sm-6 team"
+									className={`col-sm-6 team ${
+										props.data.length === 3
+											? "col-md-4"
+											: "col-md-3"
+									}`}
 								>
 									<div className="thumbnail">
 										{" "}

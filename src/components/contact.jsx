@@ -4,7 +4,10 @@ import { createClient } from "@supabase/supabase-js";
 const supabaseUrl = process.env.REACT_APP_SUPABASE_URL;
 const supabaseAnonKey = process.env.REACT_APP_SUPABASE_ANON_KEY;
 const turnstileSiteKey = process.env.REACT_APP_TURNSTILE_SITE_KEY;
-const supabase = createClient(supabaseUrl, supabaseAnonKey);
+let supabase = null;
+if (supabaseUrl && supabaseAnonKey) {
+	supabase = createClient(supabaseUrl, supabaseAnonKey);
+}
 
 const initialState = {
 	name: "",
@@ -78,9 +81,18 @@ export const Contact = (props) => {
 			return;
 		}
 		if (!supabaseUrl || !supabaseAnonKey) {
+<<<<<<< HEAD
 			console.error("Missing Supabase env vars.");
 			setSubmitStatus("error");
 			setSubmitMessage("Faltan variables de entorno de Supabase.");
+=======
+			console.error("Missing Supabase env vars. El mensaje no se guardará en Supabase.");
+			clearState();
+			setCaptchaToken("");
+			if (window.turnstile && turnstileWidgetId.current !== null) {
+				window.turnstile.reset(turnstileWidgetId.current);
+			}
+>>>>>>> 0a5735f0786a0fb741741e86f396875d1a6bcb85
 			return;
 		}
 

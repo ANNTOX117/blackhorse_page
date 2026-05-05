@@ -1,0 +1,711 @@
+{
+  "messages": [
+    {
+      "id": 1,
+      "created_at": "2026-02-03T09:15:00Z",
+      "name": "Mariana Lopez",
+      "email": "mariana@example.com",
+      "message": "Hola, me interesa conocer sus servicios de automatizacion."
+    },
+    {
+      "id": 2,
+      "created_at": "2026-02-03T12:42:00Z",
+      "name": "Carlos Ruiz",
+      "email": "carlos.ruiz@example.com",
+      "message": "Podemos agendar una llamada para hablar de integraciones?"
+    },
+    {
+      "id": 3,
+      "created_at": "2026-02-04T08:05:00Z",
+      "name": "Lucia Mendez",
+      "email": "lucia.mendez@example.com",
+      "message": "Quiero migrar mi tienda y necesito asesoramiento."
+    },
+    {
+      "id": 4,
+      "created_at": "2026-02-04T10:20:00Z",
+      "name": "Roberto Diaz",
+      "email": "roberto.d@example.com",
+      "message": "Solicitud de presupuesto para desarrollo web."
+    },
+    {
+      "id": 5,
+      "created_at": "2026-02-04T14:15:00Z",
+      "name": "Elena Gomez",
+      "email": "elena.g@example.com",
+      "message": "Tienen soporte para despliegues en AWS?"
+    },
+    {
+      "id": 6,
+      "created_at": "2026-02-05T09:00:00Z",
+      "name": "Miguel Angel",
+      "email": "miguel.a@example.com",
+      "message": "Consulta sobre planes de mantenimiento mensual."
+    },
+    {
+      "id": 7,
+      "created_at": "2026-02-05T11:30:00Z",
+      "name": "Sofia Castro",
+      "email": "sofia.c@example.com",
+      "message": "Me gustaría recibir su catálogo de servicios."
+    },
+    {
+      "id": 8,
+      "created_at": "2026-02-05T16:45:00Z",
+      "name": "Jorge Herrera",
+      "email": "jorge.h@example.com",
+      "message": "Problemas técnicos con el login de mi cuenta."
+    },
+    {
+      "id": 9,
+      "created_at": "2026-02-06T08:10:00Z",
+      "name": "Daniela Rios",
+      "email": "dani.rios@example.com",
+      "message": "Busco expertos en React y Node.js."
+    },
+    {
+      "id": 10,
+      "created_at": "2026-02-06T13:25:00Z",
+      "name": "Andres Silva",
+      "email": "andres.s@example.com",
+      "message": "¿Cuál es el tiempo promedio de entrega de un MVP?"
+    },
+    {
+      "id": 11,
+      "created_at": "2026-02-06T17:50:00Z",
+      "name": "Valeria Ortiz",
+      "email": "v.ortiz@example.com",
+      "message": "Interesada en consultoría de seguridad informática."
+    },
+    {
+      "id": 12,
+      "created_at": "2026-02-07T10:05:00Z",
+      "name": "Fernando Soler",
+      "email": "f.soler@example.com",
+      "message": "Información sobre integraciones con Shopify."
+    },
+    {
+      "id": 13,
+      "created_at": "2026-02-07T12:40:00Z",
+      "name": "Camila Nava",
+      "email": "c.nava@example.com",
+      "message": "Error en el formulario de contacto de su web."
+    },
+    {
+      "id": 14,
+      "created_at": "2026-02-08T09:15:00Z",
+      "name": "Hugo Paredes",
+      "email": "h.paredes@example.com",
+      "message": "Solicitud de demo de la plataforma."
+    },
+    {
+      "id": 15,
+      "created_at": "2026-02-08T15:30:00Z",
+      "name": "Beatriz Luna",
+      "email": "b.luna@example.com",
+      "message": "¿Ofrecen servicios de UI/UX design?"
+    },
+    {
+      "id": 16,
+      "created_at": "2026-02-09T08:45:00Z",
+      "name": "Ricardo Vega",
+      "email": "r.vega@example.com",
+      "message": "Cotización para una app móvil nativa."
+    },
+    {
+      "id": 17,
+      "created_at": "2026-02-09T11:20:00Z",
+      "name": "Natalia Cruz",
+      "email": "n.cruz@example.com",
+      "message": "Pregunta sobre el programa de afiliados."
+    },
+    {
+      "id": 18,
+      "created_at": "2026-02-09T14:10:00Z",
+      "name": "Oscar Mendoza",
+      "email": "o.mendoza@example.com",
+      "message": "Busco asesoría técnica para un proyecto Fintech."
+    },
+    {
+      "id": 19,
+      "created_at": "2026-02-10T09:30:00Z",
+      "name": "Gabriela S.",
+      "email": "g.s@example.com",
+      "message": "Me gustaría colaborar como freelance."
+    },
+    {
+      "id": 20,
+      "created_at": "2026-02-10T16:00:00Z",
+      "name": "Sebastian T.",
+      "email": "s.t@example.com",
+      "message": "Tienen experiencia en migración de bases de datos?"
+    },
+    {
+      "id": 21,
+      "created_at": "2026-02-11T10:15:00Z",
+      "name": "Paola Reyes",
+      "email": "p.reyes@example.com",
+      "message": "Duda sobre facturación internacional."
+    },
+    {
+      "id": 22,
+      "created_at": "2026-02-11T13:45:00Z",
+      "name": "Arturo Lopez",
+      "email": "arturo.l@example.com",
+      "message": "Quiero automatizar mis reportes de Excel."
+    },
+    {
+      "id": 23,
+      "created_at": "2026-02-12T08:20:00Z",
+      "name": "Marta Benitez",
+      "email": "marta.b@example.com",
+      "message": "Felicitaciones por el nuevo lanzamiento."
+    },
+    {
+      "id": 24,
+      "created_at": "2026-02-12T11:55:00Z",
+      "name": "Julian Casal",
+      "email": "j.casal@example.com",
+      "message": "Interés en el curso de ciberseguridad."
+    },
+    {
+      "id": 25,
+      "created_at": "2026-02-12T15:10:00Z",
+      "name": "Isabel Ferrer",
+      "email": "i.ferrer@example.com",
+      "message": "Cómo puedo recuperar mi contraseña?"
+    },
+    {
+      "id": 26,
+      "created_at": "2026-02-13T09:40:00Z",
+      "name": "Ramon Sanchez",
+      "email": "r.sanchez@example.com",
+      "message": "Busco partners para distribución en Latam."
+    },
+    {
+      "id": 27,
+      "created_at": "2026-02-13T12:25:00Z",
+      "name": "Lorena Gil",
+      "email": "l.gil@example.com",
+      "message": "Problema con la API al intentar conectar."
+    },
+    {
+      "id": 28,
+      "created_at": "2026-02-13T16:50:00Z",
+      "name": "Francisco M.",
+      "email": "f.m@example.com",
+      "message": "Consulta de precios para volumen alto."
+    },
+    {
+      "id": 29,
+      "created_at": "2026-02-14T10:10:00Z",
+      "name": "Clara Montes",
+      "email": "clara.m@example.com",
+      "message": "Deseo agendar una consultoría gratuita."
+    },
+    {
+      "id": 30,
+      "created_at": "2026-02-14T14:35:00Z",
+      "name": "Pablo Duarte",
+      "email": "p.duarte@example.com",
+      "message": "Tienen plantillas para e-commerce?"
+    },
+    {
+      "id": 31,
+      "created_at": "2026-02-15T09:55:00Z",
+      "name": "Adriana Torres",
+      "email": "a.torres@example.com",
+      "message": "Información sobre el plan Enterprise."
+    },
+    {
+      "id": 32,
+      "created_at": "2026-02-15T12:15:00Z",
+      "name": "Esteban Rojo",
+      "email": "e.rojo@example.com",
+      "message": "Quiero integrar pagos con Stripe."
+    },
+    {
+      "id": 33,
+      "created_at": "2026-02-15T17:05:00Z",
+      "name": "Rosa Blanca",
+      "email": "r.blanca@example.com",
+      "message": "Soporte sobre la configuración de DNS."
+    },
+    {
+      "id": 34,
+      "created_at": "2026-02-16T08:30:00Z",
+      "name": "Manuel J.",
+      "email": "m.j@example.com",
+      "message": "Urgente: Mi sitio no carga correctamente."
+    },
+    {
+      "id": 35,
+      "created_at": "2026-02-16T11:45:00Z",
+      "name": "Veronica P.",
+      "email": "v.p@example.com",
+      "message": "Duda sobre el cumplimiento de la GDPR."
+    },
+    {
+      "id": 36,
+      "created_at": "2026-02-16T15:20:00Z",
+      "name": "Cristian K.",
+      "email": "c.k@example.com",
+      "message": "Quisiera ver un portafolio de apps móviles."
+    },
+    {
+      "id": 37,
+      "created_at": "2026-02-17T09:10:00Z",
+      "name": "Monica Lara",
+      "email": "m.lara@example.com",
+      "message": "Información para prensa y medios."
+    },
+    {
+      "id": 38,
+      "created_at": "2026-02-17T13:00:00Z",
+      "name": "Sergio V.",
+      "email": "s.v@example.com",
+      "message": "Me interesa el puesto de desarrollador Frontend."
+    },
+    {
+      "id": 39,
+      "created_at": "2026-02-17T16:35:00Z",
+      "name": "Raquel D.",
+      "email": "r.d@example.com",
+      "message": "Tienen servicios de SEO y Marketing?"
+    },
+    {
+      "id": 40,
+      "created_at": "2026-02-18T10:40:00Z",
+      "name": "Ignacio F.",
+      "email": "i.f@example.com",
+      "message": "Problema con la renovación de suscripción."
+    },
+    {
+      "id": 41,
+      "created_at": "2026-02-18T14:50:00Z",
+      "name": "Patricia G.",
+      "email": "p.g@example.com",
+      "message": "Duda sobre los límites de la API gratuita."
+    },
+    {
+      "id": 42,
+      "created_at": "2026-02-19T09:25:00Z",
+      "name": "Victor Hugo",
+      "email": "v.hugo@example.com",
+      "message": "Necesito ayuda con la migración de mi CRM."
+    },
+    {
+      "id": 43,
+      "created_at": "2026-02-19T12:05:00Z",
+      "name": "Ximena R.",
+      "email": "x.r@example.com",
+      "message": "Ofrecen capacitación presencial para equipos?"
+    },
+    {
+      "id": 44,
+      "created_at": "2026-02-19T15:40:00Z",
+      "name": "Kevin M.",
+      "email": "k.m@example.com",
+      "message": "Sugerencia: Agregar modo oscuro a la app."
+    },
+    {
+      "id": 45,
+      "created_at": "2026-02-20T08:15:00Z",
+      "name": "Laura S.",
+      "email": "l.s@example.com",
+      "message": "No recibí mi factura del mes de Enero."
+    },
+    {
+      "id": 46,
+      "created_at": "2026-02-20T11:50:00Z",
+      "name": "Tomas B.",
+      "email": "t.b@example.com",
+      "message": "Quiero integrar un chatbot en mi web."
+    },
+    {
+      "id": 47,
+      "created_at": "2026-02-20T16:20:00Z",
+      "name": "Silvia A.",
+      "email": "s.a@example.com",
+      "message": "Consulta sobre compatibilidad con PHP 8.x."
+    },
+    {
+      "id": 48,
+      "created_at": "2026-02-21T10:30:00Z",
+      "name": "Guillermo Z.",
+      "email": "g.z@example.com",
+      "message": "Estoy interesado en invertir en su startup."
+    },
+    {
+      "id": 49,
+      "created_at": "2026-02-21T14:15:00Z",
+      "name": "Alba N.",
+      "email": "a.n@example.com",
+      "message": "El enlace de descarga está roto."
+    },
+    {
+      "id": 50,
+      "created_at": "2026-02-22T09:05:00Z",
+      "name": "Enrique C.",
+      "email": "e.c@example.com",
+      "message": "¿Pueden trabajar bajo un acuerdo de NDA?"
+    },
+    {
+      "id": 51,
+      "created_at": "2026-02-22T13:40:00Z",
+      "name": "Sofia V.",
+      "email": "s.v2@example.com",
+      "message": "Consulta sobre el uso de cookies."
+    },
+    {
+      "id": 52,
+      "created_at": "2026-02-23T08:55:00Z",
+      "name": "Marcos P.",
+      "email": "m.p@example.com",
+      "message": "Error al procesar el pago con tarjeta."
+    },
+    {
+      "id": 53,
+      "created_at": "2026-02-23T11:20:00Z",
+      "name": "Lola M.",
+      "email": "lola.m@example.com",
+      "message": "Me interesa su blog, ¿aceptan guest posts?"
+    },
+    {
+      "id": 54,
+      "created_at": "2026-02-23T15:10:00Z",
+      "name": "Felipe Q.",
+      "email": "f.q@example.com",
+      "message": "Quisiera solicitar una entrevista para un podcast."
+    },
+    {
+      "id": 55,
+      "created_at": "2026-02-24T10:00:00Z",
+      "name": "Diana L.",
+      "email": "diana.l@example.com",
+      "message": "Información sobre accesibilidad web."
+    },
+    {
+      "id": 56,
+      "created_at": "2026-02-24T14:45:00Z",
+      "name": "Santiago G.",
+      "email": "santi.g@example.com",
+      "message": "Tienen oficinas físicas en España?"
+    },
+    {
+      "id": 57,
+      "created_at": "2026-02-25T09:30:00Z",
+      "name": "Jimena F.",
+      "email": "j.f@example.com",
+      "message": "Necesito un presupuesto para un rediseño total."
+    },
+    {
+      "id": 58,
+      "created_at": "2026-02-25T12:50:00Z",
+      "name": "Alex R.",
+      "email": "alex.r@example.com",
+      "message": "Duda sobre el uso de la API en Python."
+    },
+    {
+      "id": 59,
+      "created_at": "2026-02-25T16:15:00Z",
+      "name": "Brenda T.",
+      "email": "b.t@example.com",
+      "message": "Quiero dar de baja mi suscripción."
+    },
+    {
+      "id": 60,
+      "created_at": "2026-02-26T08:40:00Z",
+      "name": "Matias S.",
+      "email": "m.s@example.com",
+      "message": "Cómo puedo ser partner tecnológico?"
+    },
+    {
+      "id": 61,
+      "created_at": "2026-02-26T11:10:00Z",
+      "name": "Rocio C.",
+      "email": "r.c@example.com",
+      "message": "Consulta sobre hosting gestionado."
+    },
+    {
+      "id": 62,
+      "created_at": "2026-02-26T14:30:00Z",
+      "name": "Jaime O.",
+      "email": "j.o@example.com",
+      "message": "Me gustaría probar la versión beta."
+    },
+    {
+      "id": 63,
+      "created_at": "2026-02-27T09:20:00Z",
+      "name": "Nuria X.",
+      "email": "n.x@example.com",
+      "message": "Solicitud de catálogo de servicios 2026."
+    },
+    {
+      "id": 64,
+      "created_at": "2026-02-27T13:55:00Z",
+      "name": "Pablo E.",
+      "email": "p.e@example.com",
+      "message": "Recomendación de arquitectura para microservicios."
+    },
+    {
+      "id": 65,
+      "created_at": "2026-02-27T17:10:00Z",
+      "name": "Estefania H.",
+      "email": "e.h@example.com",
+      "message": "Busco asesoría para e-commerce B2B."
+    },
+    {
+      "id": 66,
+      "created_at": "2026-02-28T10:15:00Z",
+      "name": "Daniel G.",
+      "email": "d.g@example.com",
+      "message": "¿Pueden integrar hardware específico?"
+    },
+    {
+      "id": 67,
+      "created_at": "2026-02-28T15:25:00Z",
+      "name": "Claudia J.",
+      "email": "c.j@example.com",
+      "message": "Error 500 al intentar subir un archivo."
+    },
+    {
+      "id": 68,
+      "created_at": "2026-03-01T08:50:00Z",
+      "name": "Ivan L.",
+      "email": "i.l@example.com",
+      "message": "Tienen descuentos para ONGs?"
+    },
+    {
+      "id": 69,
+      "created_at": "2026-03-01T12:40:00Z",
+      "name": "Sandra B.",
+      "email": "s.b@example.com",
+      "message": "Cómo configuro las notificaciones push?"
+    },
+    {
+      "id": 70,
+      "created_at": "2026-03-01T16:05:00Z",
+      "name": "Ruben M.",
+      "email": "r.m@example.com",
+      "message": "Busco expertos en Kubernetes."
+    },
+    {
+      "id": 71,
+      "created_at": "2026-03-02T09:35:00Z",
+      "name": "Andrea P.",
+      "email": "a.p@example.com",
+      "message": "Información sobre seguridad de datos."
+    },
+    {
+      "id": 72,
+      "created_at": "2026-03-02T13:20:00Z",
+      "name": "Mario S.",
+      "email": "m.s2@example.com",
+      "message": "Duda con el registro de dominio."
+    },
+    {
+      "id": 73,
+      "created_at": "2026-03-02T16:45:00Z",
+      "name": "Gloria K.",
+      "email": "g.k@example.com",
+      "message": "Propuesta de colaboración comercial."
+    },
+    {
+      "id": 74,
+      "created_at": "2026-03-03T10:10:00Z",
+      "name": "Luis Alberto",
+      "email": "l.alberto@example.com",
+      "message": "Necesito recuperar logs de la semana pasada."
+    },
+    {
+      "id": 75,
+      "created_at": "2026-03-03T14:30:00Z",
+      "name": "Erika V.",
+      "email": "e.v@example.com",
+      "message": "Cómo escalar mi plan actual?"
+    },
+    {
+      "id": 76,
+      "created_at": "2026-03-04T09:15:00Z",
+      "name": "Pedro D.",
+      "email": "p.d@example.com",
+      "message": "Consulta sobre API Rate Limiting."
+    },
+    {
+      "id": 77,
+      "created_at": "2026-03-04T12:55:00Z",
+      "name": "Julia Z.",
+      "email": "j.z@example.com",
+      "message": "Busco formación para mi equipo de TI."
+    },
+    {
+      "id": 78,
+      "created_at": "2026-03-04T16:40:00Z",
+      "name": "Hugo F.",
+      "email": "h.f@example.com",
+      "message": "Error en la documentación técnica."
+    },
+    {
+      "id": 79,
+      "created_at": "2026-03-05T10:25:00Z",
+      "name": "Belén R.",
+      "email": "b.r@example.com",
+      "message": "Tienen servicios de migración Cloud?"
+    },
+    {
+      "id": 80,
+      "created_at": "2026-03-05T15:05:00Z",
+      "name": "Oscar G.",
+      "email": "o.g@example.com",
+      "message": "Duda con el panel de administración."
+    },
+    {
+      "id": 81,
+      "created_at": "2026-03-06T08:50:00Z",
+      "name": "Tatiana M.",
+      "email": "t.m@example.com",
+      "message": "Quisiera agendar una demo guiada."
+    },
+    {
+      "id": 82,
+      "created_at": "2026-03-06T11:40:00Z",
+      "name": "Raul S.",
+      "email": "r.s@example.com",
+      "message": "Consulta sobre Backup y Disaster Recovery."
+    },
+    {
+      "id": 83,
+      "created_at": "2026-03-06T14:15:00Z",
+      "name": "Ines O.",
+      "email": "i.o@example.com",
+      "message": "Solicitud de precios para 50 licencias."
+    },
+    {
+      "id": 84,
+      "created_at": "2026-03-07T09:30:00Z",
+      "name": "Marcos U.",
+      "email": "m.u@example.com",
+      "message": "El sistema está lento desde esta mañana."
+    },
+    {
+      "id": 85,
+      "created_at": "2026-03-07T13:10:00Z",
+      "name": "Paula T.",
+      "email": "p.t@example.com",
+      "message": "¿Cómo cambio mi correo principal?"
+    },
+    {
+      "id": 86,
+      "created_at": "2026-03-08T10:05:00Z",
+      "name": "Fernando B.",
+      "email": "f.b@example.com",
+      "message": "Interés en consultoría DevOps."
+    },
+    {
+      "id": 87,
+      "created_at": "2026-03-08T15:50:00Z",
+      "name": "Silvia R.",
+      "email": "s.r@example.com",
+      "message": "Información sobre API webhooks."
+    },
+    {
+      "id": 88,
+      "created_at": "2026-03-09T09:45:00Z",
+      "name": "Andres C.",
+      "email": "a.c@example.com",
+      "message": "Consulta sobre compatibilidad móvil."
+    },
+    {
+      "id": 89,
+      "created_at": "2026-03-09T14:20:00Z",
+      "name": "Luciana F.",
+      "email": "l.f@example.com",
+      "message": "Propuesta de branding y diseño."
+    },
+    {
+      "id": 90,
+      "created_at": "2026-03-10T08:10:00Z",
+      "name": "Guido P.",
+      "email": "g.p@example.com",
+      "message": "Reporte de vulnerabilidad encontrado."
+    },
+    {
+      "id": 91,
+      "created_at": "2026-03-10T12:35:00Z",
+      "name": "Celia G.",
+      "email": "c.g@example.com",
+      "message": "Quiero integrar con Google Sheets."
+    },
+    {
+      "id": 92,
+      "created_at": "2026-03-10T17:00:00Z",
+      "name": "Ramiro D.",
+      "email": "r.d2@example.com",
+      "message": "Duda sobre facturas proforma."
+    },
+    {
+      "id": 93,
+      "created_at": "2026-03-11T09:25:00Z",
+      "name": "Valeria J.",
+      "email": "v.j@example.com",
+      "message": "Cómo exportar mis datos en CSV?"
+    },
+    {
+      "id": 94,
+      "created_at": "2026-03-11T13:15:00Z",
+      "name": "Esteban L.",
+      "email": "e.l@example.com",
+      "message": "Problema con la zona horaria del sistema."
+    },
+    {
+      "id": 95,
+      "created_at": "2026-03-11T16:55:00Z",
+      "name": "Monica W.",
+      "email": "m.w@example.com",
+      "message": "Consulta sobre soporte 24/7."
+    },
+    {
+      "id": 96,
+      "created_at": "2026-03-12T10:40:00Z",
+      "name": "Fabian H.",
+      "email": "f.h@example.com",
+      "message": "Solicito información para distribuidores."
+    },
+    {
+      "id": 97,
+      "created_at": "2026-03-12T14:25:00Z",
+      "name": "Carolina S.",
+      "email": "c.s@example.com",
+      "message": "Necesito un experto en base de datos NoSQL."
+    },
+    {
+      "id": 98,
+      "created_at": "2026-03-13T09:10:00Z",
+      "name": "Gustavo M.",
+      "email": "g.m@example.com",
+      "message": "Tienen integración con Slack?"
+    },
+    {
+      "id": 99,
+      "created_at": "2026-03-13T12:00:00Z",
+      "name": "Elena R.",
+      "email": "e.r@example.com",
+      "message": "Cómo puedo eliminar mi cuenta?"
+    },
+    {
+      "id": 100,
+      "created_at": "2026-03-13T15:45:00Z",
+      "name": "Sebastian F.",
+      "email": "s.f@example.com",
+      "message": "Consulta sobre certificados SSL."
+    },
+    {
+      "id": 101,
+      "created_at": "2026-03-14T10:00:00Z",
+      "name": "Laura Mendez",
+      "email": "l.mendez@example.com",
+      "message": "Gracias por la ayuda de ayer, todo funciona."
+    }
+  ]
+}

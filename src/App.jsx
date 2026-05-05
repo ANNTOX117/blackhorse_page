@@ -8,6 +8,7 @@ import { Services } from "./components/services";
 //import { Testimonials } from "./components/testimonials";
 import { Team } from "./components/Team";
 import { Contact } from "./components/contact";
+import { Admin } from "./components/admin";
 import JsonData from "./data/data.json";
 import SmoothScroll from "smooth-scroll";
 import "./App.css";
@@ -23,6 +24,22 @@ const App = () => {
 		setLandingPageData(JsonData);
 	}, []);
 
+	const isAdminRoute =
+		window.location.pathname === "/admin" ||
+		window.location.pathname === "/admin/" ||
+		window.location.hash === "#/admin";
+
+	if (isAdminRoute) {
+		return <Admin />;
+	}
+
+	const phoneDigits = landingPageData?.Contact?.phone
+		? landingPageData.Contact.phone.replace(/\D/g, "")
+		: "";
+	const whatsappHref = phoneDigits
+		? `https://wa.me/${phoneDigits}`
+		: "https://wa.me/";
+
 	return (
 		<div>
 			<Navigation />
@@ -34,6 +51,15 @@ const App = () => {
 			<Testimonials data={landingPageData.Testimonials} />*/}
 			<Team data={landingPageData.Team} />
 			<Contact data={landingPageData.Contact} />
+			<a
+				className="bhss-whatsapp-float"
+				href={whatsappHref}
+				target="_blank"
+				rel="noreferrer"
+				aria-label="WhatsApp"
+			>
+				<i className="fa fa-whatsapp" aria-hidden="true"></i>
+			</a>
 		</div>
 	);
 };

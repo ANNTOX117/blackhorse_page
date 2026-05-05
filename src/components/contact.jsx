@@ -16,6 +16,8 @@ const currentYear = new Date().getFullYear();
 export const Contact = (props) => {
 	const [{ name, email, message }, setState] = useState(initialState);
 	const [captchaToken, setCaptchaToken] = useState("");
+	const [submitStatus, setSubmitStatus] = useState("idle");
+	const [submitMessage, setSubmitMessage] = useState("");
 	const turnstileRef = useRef(null);
 	const turnstileWidgetId = useRef(null);
 
@@ -65,14 +67,20 @@ export const Contact = (props) => {
 		e.preventDefault();
 		// Guard: only submit when all required fields are filled.
 		if (!name || !email || !message) {
+			setSubmitStatus("error");
+			setSubmitMessage("Completa todos los campos antes de enviar.");
 			return;
 		}
 		// Guard: require captcha token before submit.
 		if (!captchaToken) {
+			setSubmitStatus("error");
+			setSubmitMessage("Completa el captcha antes de enviar.");
 			return;
 		}
 		if (!supabaseUrl || !supabaseAnonKey) {
 			console.error("Missing Supabase env vars.");
+			setSubmitStatus("error");
+			setSubmitMessage("Faltan variables de entorno de Supabase.");
 			return;
 		}
 
@@ -86,10 +94,14 @@ export const Contact = (props) => {
 
 		if (error) {
 			console.error(error.message);
+			setSubmitStatus("error");
+			setSubmitMessage("No se pudo enviar el mensaje. Intenta de nuevo.");
 			return;
 		}
 
 		clearState();
+		setSubmitStatus("success");
+		setSubmitMessage("Mensaje enviado con éxito.");
 		setCaptchaToken("");
 		if (window.turnstile && turnstileWidgetId.current !== null) {
 			window.turnstile.reset(turnstileWidgetId.current);
@@ -162,6 +174,18 @@ export const Contact = (props) => {
 										ref={turnstileRef}
 										className="cf-turnstile"
 									/>
+								) : null}
+								{submitStatus !== "idle" ? (
+									<div
+										className={`alert ${
+											submitStatus === "success"
+												? "alert-success"
+												: "alert-danger"
+										}`}
+										role="alert"
+									>
+										{submitMessage}
+									</div>
 								) : null}
 								<div id="success"></div>
 								<button

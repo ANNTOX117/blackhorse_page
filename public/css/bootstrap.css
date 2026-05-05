@@ -4278,6 +4278,17 @@ select[multiple].input-group-sm > .input-group-btn > .btn {
   font-size: 18px;
   line-height: 20px;
 }
+
+@media (max-width: 768px) {
+  .navbar-brand {
+    padding: 0;
+    float: none;
+  }
+
+  .navbar-toggle {
+    margin-right: 0 !important;
+  }
+}
 .navbar-brand:hover,
 .navbar-brand:focus {
   text-decoration: none;

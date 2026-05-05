@@ -26,7 +26,7 @@ export const Team = (props) => {
 										<img
 											src={d.img}
 											alt="..."
-											className="team-img"
+											className="team-img bhss-team-hex"
 										/>
 										<div className="caption">
 											<h4>{d.name}</h4>

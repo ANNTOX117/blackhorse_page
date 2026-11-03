@@ -21,7 +21,7 @@ export const Navigation = (props) => {
 						<img
 							src="/img/logos/bhlogo.png"
 							alt="logo"
-							style={{ width: "20%" }}
+							className="bhss-nav-logo"
 						/>
 					</a>
 				</div>
@@ -31,14 +31,19 @@ export const Navigation = (props) => {
 					id="bs-example-navbar-collapse-1"
 				>
 					<ul className="nav navbar-nav navbar-right">
-						<li>
+						{/*<li>
 							<a href="#features" className="page-scroll">
-								Caracteristicas
+								Nosotros
 							</a>
-						</li>
+						</li>*/}
 						<li>
 							<a href="#about" className="page-scroll">
 								Nosotros
+							</a>
+						</li>
+						<li>
+							<a href="#how-we-work" className="page-scroll">
+								Como Trabajamos
 							</a>
 						</li>
 						<li>
@@ -51,11 +56,11 @@ export const Navigation = (props) => {
 								Gallery
 							</a>
 						</li>*/}
-						{/*<li>
-							<a href="#testimonials" className="page-scroll">
-								Testimonials
+						<li>
+							<a href="#cases" className="page-scroll">
+								Casos
 							</a>
-						</li>*/}
+						</li>
 						<li>
 							<a href="#team" className="page-scroll">
 								Equipo

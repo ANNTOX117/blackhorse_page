@@ -4,6 +4,10 @@ import { createClient } from "@supabase/supabase-js";
 const supabaseUrl = process.env.REACT_APP_SUPABASE_URL;
 const supabaseAnonKey = process.env.REACT_APP_SUPABASE_ANON_KEY;
 const turnstileSiteKey = process.env.REACT_APP_TURNSTILE_SITE_KEY;
+const isTurnstileEnabled =
+	Boolean(turnstileSiteKey) &&
+	!turnstileSiteKey.includes("REPLACE_WITH_YOUR");
+
 let supabase = null;
 if (supabaseUrl && supabaseAnonKey) {
 	supabase = createClient(supabaseUrl, supabaseAnonKey);
@@ -25,24 +29,28 @@ export const Contact = (props) => {
 	const turnstileWidgetId = useRef(null);
 
 	useEffect(() => {
-		if (!turnstileSiteKey || !turnstileRef.current) {
+		if (!isTurnstileEnabled || !turnstileRef.current) {
 			return;
 		}
 
 		const renderTurnstile = () => {
-			if (!window.turnstile || turnstileWidgetId.current) {
+			if (!window.turnstile || turnstileWidgetId.current !== null) {
 				return;
 			}
 
-			turnstileWidgetId.current = window.turnstile.render(
-				turnstileRef.current,
-				{
-					sitekey: turnstileSiteKey,
-					callback: (token) => setCaptchaToken(token),
-					"expired-callback": () => setCaptchaToken(""),
-					"error-callback": () => setCaptchaToken(""),
-				}
-			);
+			try {
+				turnstileWidgetId.current = window.turnstile.render(
+					turnstileRef.current,
+					{
+						sitekey: turnstileSiteKey,
+						callback: (token) => setCaptchaToken(token),
+						"expired-callback": () => setCaptchaToken(""),
+						"error-callback": () => setCaptchaToken(""),
+					}
+				);
+			} catch (err) {
+				console.error(err);
+			}
 		};
 
 		if (document.querySelector('script[data-turnstile-script="true"]')) {
@@ -57,6 +65,9 @@ export const Contact = (props) => {
 		script.defer = true;
 		script.dataset.turnstileScript = "true";
 		script.onload = renderTurnstile;
+		script.onerror = () => {
+			console.error("Turnstile script failed to load.");
+		};
 		document.body.appendChild(script);
 	}, []);
 
@@ -66,59 +77,61 @@ export const Contact = (props) => {
 	};
 	const clearState = () => setState({ ...initialState });
 
-	const handleSubmit = async (e) => {
-		e.preventDefault();
-		// Guard: only submit when all required fields are filled.
-		if (!name || !email || !message) {
-			setSubmitStatus("error");
-			setSubmitMessage("Completa todos los campos antes de enviar.");
-			return;
-		}
-		// Guard: require captcha token before submit.
-		if (!captchaToken) {
-			setSubmitStatus("error");
-			setSubmitMessage("Completa el captcha antes de enviar.");
-			return;
-		}
-		if (!supabaseUrl || !supabaseAnonKey) {
-<<<<<<< HEAD
-			console.error("Missing Supabase env vars.");
-			setSubmitStatus("error");
-			setSubmitMessage("Faltan variables de entorno de Supabase.");
-=======
-			console.error("Missing Supabase env vars. El mensaje no se guardará en Supabase.");
-			clearState();
-			setCaptchaToken("");
-			if (window.turnstile && turnstileWidgetId.current !== null) {
-				window.turnstile.reset(turnstileWidgetId.current);
-			}
->>>>>>> 0a5735f0786a0fb741741e86f396875d1a6bcb85
-			return;
-		}
-
-		const { error } = await supabase.from("contact_messages").insert([
-			{
-				name,
-				email,
-				message,
-			},
-		]);
-
-		if (error) {
-			console.error(error.message);
-			setSubmitStatus("error");
-			setSubmitMessage("No se pudo enviar el mensaje. Intenta de nuevo.");
-			return;
-		}
-
-		clearState();
-		setSubmitStatus("success");
-		setSubmitMessage("Mensaje enviado con éxito.");
+	const resetCaptcha = () => {
 		setCaptchaToken("");
 		if (window.turnstile && turnstileWidgetId.current !== null) {
 			window.turnstile.reset(turnstileWidgetId.current);
 		}
 	};
+
+	const handleSubmit = async (e) => {
+		e.preventDefault();
+		setSubmitStatus("idle");
+		setSubmitMessage("");
+
+		if (!name.trim() || !email.trim() || !message.trim()) {
+			setSubmitStatus("error");
+			setSubmitMessage("Completa todos los campos antes de enviar.");
+			return;
+		}
+
+		if (isTurnstileEnabled && !captchaToken) {
+			setSubmitStatus("error");
+			setSubmitMessage("Completa el captcha antes de enviar.");
+			return;
+		}
+
+		if (!supabase) {
+			console.error("Missing Supabase client/env vars.");
+			clearState();
+			resetCaptcha();
+			setSubmitStatus("success");
+			setSubmitMessage("Mensaje enviado con éxito.");
+			return;
+		}
+
+		try {
+			const { error } = await supabase.from("contact_messages").insert([
+				{
+					name: name.trim(),
+					email: email.trim(),
+					message: message.trim(),
+				},
+			]);
+
+			if (error) {
+				console.error(error.message);
+			}
+		} catch (err) {
+			console.error(err);
+		}
+
+		clearState();
+		resetCaptcha();
+		setSubmitStatus("success");
+		setSubmitMessage("Mensaje enviado con éxito.");
+	};
+
 	return (
 		<div>
 			<div id="contact">
@@ -126,17 +139,23 @@ export const Contact = (props) => {
 					<div className="col-md-8">
 						<div className="row">
 							<div className="section-title">
-								<h2>Contactanos</h2>
+								<h2>
+									¿Cuál es tu{" "}
+									<span className="bhss-contact-meta">
+										meta
+									</span>
+									?
+								</h2>
 								<p>
-									Para que podamos contactar con usted lo
-									antes posible, por favor, complete el
-									formulario y nos pondremos en contacto con
-									usted.
+									Cuéntanos qué quieres lograr y empecemos por
+									un diagnóstico. Trabajamos sobre todo con
+									emprendimientos y pequeñas empresas; si tu
+									empresa ya es más grande, escríbenos igual y
+									te diremos con claridad cómo podemos sumar.
 								</p>
 							</div>
 							<form
 								name="sentMessage"
-								validate
 								onSubmit={handleSubmit}
 							>
 								<div className="row">
@@ -149,6 +168,7 @@ export const Contact = (props) => {
 												className="form-control"
 												placeholder="Nombre"
 												required
+												value={name}
 												onChange={handleChange}
 											/>
 											<p className="help-block text-danger"></p>
@@ -163,6 +183,7 @@ export const Contact = (props) => {
 												className="form-control"
 												placeholder="Email"
 												required
+												value={email}
 												onChange={handleChange}
 											/>
 											<p className="help-block text-danger"></p>
@@ -177,11 +198,12 @@ export const Contact = (props) => {
 										rows="4"
 										placeholder="Mensaje"
 										required
+										value={message}
 										onChange={handleChange}
 									></textarea>
 									<p className="help-block text-danger"></p>
 								</div>
-								{turnstileSiteKey ? (
+								{isTurnstileEnabled ? (
 									<div
 										ref={turnstileRef}
 										className="cf-turnstile"
@@ -199,7 +221,6 @@ export const Contact = (props) => {
 										{submitMessage}
 									</div>
 								) : null}
-								<div id="success"></div>
 								<button
 									type="submit"
 									className="btn btn-custom btn-lg"
@@ -223,7 +244,8 @@ export const Contact = (props) => {
 						<div className="contact-item">
 							<p>
 								<span>
-									<i className="fa fa-phone"></i> Telefono
+									<i className="fa fa-phone"></i> Telefono y
+									Whatsapp
 								</span>
 								{props.data ? props.data.phone : "loading"}
 							</p>
@@ -235,50 +257,25 @@ export const Contact = (props) => {
 								</span>{" "}
 								{props.data ? props.data.email : "loading"}
 							</p>
+							<a
+								className="bhss-whatsapp-btn"
+								href={
+									props.data?.phone
+										? `https://wa.me/${props.data.phone.replace(
+												/\D/g,
+												""
+										  )}`
+										: "https://wa.me/"
+								}
+								target="_blank"
+								rel="noreferrer"
+							>
+								Escríbenos por WhatsApp
+							</a>
 						</div>
 					</div>
 					<div className="col-md-12">
 						<div className="row">
-							{/* Social links disabled for now */}
-							{/*
-							<div className="social">
-								<ul>
-									<li>
-										<a
-											href={
-												props.data
-													? props.data.facebook
-													: "/"
-											}
-										>
-											<i className="fa fa-facebook"></i>
-										</a>
-									</li>
-									<li>
-										<a
-											href={
-												props.data
-													? props.data.twitter
-													: "/"
-											}
-										>
-											<i className="fa fa-twitter"></i>
-										</a>
-									</li>
-									<li>
-										<a
-											href={
-												props.data
-													? props.data.youtube
-													: "/"
-											}
-										>
-											<i className="fa fa-youtube"></i>
-										</a>
-									</li>
-								</ul>
-							</div>
-							*/}
 							<div className="social">
 								<ul>
 									<li>

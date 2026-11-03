@@ -3,10 +3,12 @@ import { Navigation } from "./components/navigation";
 import { Header } from "./components/header";
 import { Features } from "./components/features";
 import { About } from "./components/about";
+import { HowWeWork } from "./components/howWeWork";
 import { Services } from "./components/services";
 //import { Gallery } from "./components/gallery";
 //import { Testimonials } from "./components/testimonials";
 import { Team } from "./components/Team";
+import { Cases } from "./components/cases";
 import { Contact } from "./components/contact";
 import { Admin } from "./components/admin";
 import JsonData from "./data/data.json";
@@ -33,33 +35,19 @@ const App = () => {
 		return <Admin />;
 	}
 
-	const phoneDigits = landingPageData?.Contact?.phone
-		? landingPageData.Contact.phone.replace(/\D/g, "")
-		: "";
-	const whatsappHref = phoneDigits
-		? `https://wa.me/${phoneDigits}`
-		: "https://wa.me/";
-
 	return (
 		<div>
 			<Navigation />
 			<Header data={landingPageData.Header} />
 			<Features data={landingPageData.Features} />
 			<About data={landingPageData.About} />
+			<HowWeWork />
 			<Services data={landingPageData.Services} />
 			{/* <Gallery data={landingPageData.Gallery} /> }
 			<Testimonials data={landingPageData.Testimonials} />*/}
+			<Cases />
 			<Team data={landingPageData.Team} />
 			<Contact data={landingPageData.Contact} />
-			<a
-				className="bhss-whatsapp-float"
-				href={whatsappHref}
-				target="_blank"
-				rel="noreferrer"
-				aria-label="WhatsApp"
-			>
-				<i className="fa fa-whatsapp" aria-hidden="true"></i>
-			</a>
 		</div>
 	);
 };

@@ -1,21 +1,19 @@
 {
 	"Header": {
-		"title": "We are Black Horse",
+		"title": "We are BlackHorse",
 		"paragraph": "Automatiza, Crece, Vive."
 	},
 	"About": {
-		"paragraph": "En Black Horse Software Solutions transformamos tu negocio de e-commerce con soluciones tecnológicas robustas y adaptables, basadas en años de experiencia en procesos de negocio. Nuestro alto grado de especialización no solo garantiza la eficiencia y optimización de tus operaciones, sino que también te ofrece la tranquilidad de saber que tu negocio está en manos expertas, permitiéndote disfrutar, tanto de su éxito comercial, como de tu vida personal.",
+		"paragraph": "No somos solo una consultoría digital: somos una **consultoría de negocio** que conoce tu operación a fondo para implementar lo digital. Porque **nadie crece con los ojos cerrados:** crecer sin conocer tus procesos es como jugar póker sin ver tus cartas.",
 		"Why": [
-			"Pensamos en negocio",
-			"Tecnología que escala sin fricción",
-			"Menos problemas, más control",
-			"Operaciones que no se detienen"
+			"Pensamos en negocio, no solo en tecnología",
+			"Hoy tu presupuesto, mañana tu meta",
+			"Procesos claros antes de la IA"
 		],
 		"Why2": [
-			"Decisiones claras",
-			"Ventaja competitiva real",
-			"Tu e-commerce funciona solo",
-			"Tranquilidad para crecer"
+			"Vemos problemas antes de que te pasen",
+			"Soluciones que escalan, no parches",
+			"Una sola marca, de punta a punta"
 		]
 	},
 	"Gallery": [
@@ -67,34 +65,24 @@
 	],
 	"Services": [
 		{
-			"icon": "fa fa-wordpress",
-			"name": "Desarrollo de plataformas e-commerce",
-			"text": "Creamos tiendas en línea robustas, escalables y listas para crecer con tu negocio."
+			"icon": "fa fa-line-chart",
+			"name": "Crecimiento de e-commerce",
+			"text": "Conversión, Meta Ads y reporte mensual. Ganamos cuando tú vendes"
 		},
 		{
-			"icon": "fa fa-cart-arrow-down",
-			"name": "Integración de sistemas y automatización",
-			"text": "Conectamos tu e-commerce con ERP, CRM, pagos y logística para eliminar procesos manuales."
+			"icon": "fa fa-shopping-cart",
+			"name": "Tienda en línea 360",
+			"text": "Tu tienda Shopify lista para vender: diseño, catálogo, pagos y capacitación."
 		},
 		{
-			"icon": "fa fa-cloud-download",
-			"name": "Soporte y mantenimiento continuo",
-			"text": "Aseguramos la estabilidad, seguridad y rendimiento de tu plataforma día a día."
+			"icon": "fa fa-link",
+			"name": "Integración y automatización",
+			"text": "Tu sistema conectado a la tienda, facturación automática, IA y datos en un lugar."
 		},
 		{
-			"icon": "fa fa-language",
-			"name": "Consultoría tecnológica estratégica",
-			"text": "Definimos la arquitectura y las herramientas adecuadas según tus objetivos comerciales."
-		},
-		{
-			"icon": "fa fa-plane",
-			"name": "Escalabilidad y performance",
-			"text": "Preparamos tu infraestructura para picos de tráfico, crecimiento y nuevas funcionalidades."
-		},
-		{
-			"icon": "fa fa-pie-chart",
-			"name": "Optimización de procesos de negocio",
-			"text": "Analizamos y mejoramos tu operación digital para reducir costos y errores."
+			"icon": "fa fa-car",
+			"name": "Logística · ShipHub",
+			"text": "Envíos en 3 pasos, comparador de tarifas y estatus en tiempo real."
 		}
 	],
 	"Testimonials": [
@@ -131,17 +119,17 @@
 	],
 	"Team": [
 		{
-			"img": "img/logos/blackhorse_icon.png",
+			"img": "/img/team/nestor.png",
 			"name": "Nestor",
 			"job": "Chief Executive Officer"
 		},
 		{
-			"img": "img/team/ivan.jpeg",
+			"img": "/img/team/ivan.jpeg",
 			"name": "Ivan",
 			"job": "Chief Growth Officer"
 		},
 		{
-			"img": "img/logos/blackhorse_icon.png",
+			"img": "/img/team/antonio.jpg",
 			"name": "Antonio",
 			"job": "Chief Data Officer"
 		}
@@ -154,24 +142,24 @@
 	},
 	"Features": [
 		{
-			"icon": "fa fa-comments-o",
-			"title": "Innovación con Propósito:",
-			"text": "Impulsa tu e-commerce con soluciones innovadoras que optimizan procesos y te regalan tiempo para lo que realmente importa."
+			"icon": "fa fa-lightbulb-o",
+			"title": "Retirate en 5 a 10 años",
+			"text": "Construir el capital que te deje dejar de operar y disfrutar."
 		},
 		{
-			"icon": "fa fa-bullhorn",
-			"title": "Eficiencia y Bienestar",
-			"text": "Descubre la tecnología que potencia tu negocio y te permite vivir en equilibrio. Automatiza, crece y disfruta cada día."
+			"icon": "fa fa-usd",
+			"title": "Un segundo ingreso",
+			"text": "Un negocio que genere dinero sin depender de tu salario."
 		},
 		{
-			"icon": "fa fa-group",
-			"title": "Crecimiento sin Sacrificio",
-			"text": "Con BLACK HORSE SOFTWARE SOLUTIONS, cada proceso se convierte en una oportunidad para alcanzar el éxito profesional y personal."
+			"icon": "fa fa-key",
+			"title": "Dejar de ser empleado",
+			"text": "Ser dueño de tu tiempo y de tus decisiones."
 		},
 		{
 			"icon": "fa fa-magic",
-			"title": "Transformación que Libera",
-			"text": "Transformamos tu negocio, equilibramos tu vida. Tecnología robusta para que puedas disfrutar cada momento."
+			"title": "Ser el más grande",
+			"text": "Llevar tu marca a liderar su industria en los próximos 20 años."
 		}
 	]
 }

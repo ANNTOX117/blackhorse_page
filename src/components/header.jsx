@@ -18,10 +18,10 @@ export const Header = (props) => {
 										: "Loading"}
 								</p>
 								<a
-									href="#features"
+									href="#contact"
 									className="btn btn-custom btn-lg page-scroll"
 								>
-									Aprender Más
+									Agenda un Diagnóstico
 								</a>
 							</div>
 						</div>

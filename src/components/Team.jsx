@@ -6,11 +6,9 @@ export const Team = (props) => {
 			<div className="container">
 				<div className="col-md-8 col-md-offset-2 section-title">
 					<h2>Conoce al Team</h2>
-					<p>
-						Conoce a nuestro equipo de expertos en desarrollo de software y e-commerce.
-					</p>
+					<p>Las personas detrás de cada diagnóstico.</p>
 				</div>
-				<div id="row">
+				<div className="row">
 					{props.data
 						? props.data.map((d, i) => (
 								<div
@@ -26,7 +24,7 @@ export const Team = (props) => {
 										<img
 											src={d.img}
 											alt="..."
-											className="team-img bhss-team-hex"
+											className="team-img bhss-team-round"
 										/>
 										<div className="caption">
 											<h4>{d.name}</h4>
